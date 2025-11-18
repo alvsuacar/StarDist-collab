@@ -1,0 +1,643 @@
+{
+  "n5": "4.0.0",
+  "paintera": {
+    "globalTransform": [
+      7.722616275307748,
+      0.0,
+      0.0,
+      -211.52678458234237,
+      0.0,
+      7.722616275307748,
+      0.0,
+      -190.27128160228006,
+      0.0,
+      0.0,
+      7.722616275307748,
+      -275.08648011321685
+    ],
+    "windowProperties": {
+      "width": 1550,
+      "height": 838,
+      "isFullScreen": false
+    },
+    "crosshairConfig": {
+      "onFocusColor": "#FF0088FF",
+      "offFocusColor": "#FFFFFF80",
+      "isVisible": true
+    },
+    "orthoSliceConfig": {
+      "enabled": true,
+      "showTopLeft": true,
+      "showTopRight": true,
+      "showBottomLeft": true,
+      "opacity": 1.0,
+      "shading": 0.1
+    },
+    "navigationConfig": {
+      "allowRotations": true,
+      "buttonRotationSpeeds": {
+        "slow": 0.5,
+        "regular": 5.0,
+        "fast": 45.0
+      }
+    },
+    "viewer3DConfig": {
+      "affine": [
+        -0.0037980284739907422,
+        -0.013884969049321707,
+        -0.003771651889332561,
+        0.813939097913441,
+        -0.011085659206014576,
+        0.005310629194643207,
+        -0.008387378689988892,
+        0.6033586775906087,
+        0.00917201632374431,
+        6.690260238238595E-4,
+        -0.011699113833987033,
+        0.12141077293059536
+      ],
+      "areMeshesEnabled": true,
+      "background": "#000000FF",
+      "showBlockBoundaries": false,
+      "rendererBlockSize": 16,
+      "numElementsPerFrame": 10000,
+      "frameDelayMsec": 20,
+      "sceneUpdateDelayMsec": 250
+    },
+    "screenScalesConfig": {
+      "scales": [
+        1.0,
+        0.5,
+        0.25,
+        0.125
+      ]
+    },
+    "scaleBarOverlayConfig": {
+      "overlayFont": {
+        "name": "System Regular",
+        "size": 18.0
+      },
+      "foregroundColor": "#FFFFFFFF",
+      "backgroundColor": "#00000088",
+      "isShowing": false,
+      "targetScaleBarLength": 200.0
+    },
+    "bookmarkConfig": {
+      "transitionTime": {
+        "millis": 300.0
+      }
+    },
+    "arbitraryMeshConfig": {
+      "isVisible": true,
+      "meshes": []
+    },
+    "menuBarConfig": {
+      "isVisible": true,
+      "mode": "OVERLAY"
+    },
+    "sideBarConfig": {
+      "isVisible": true,
+      "width": 350.0
+    },
+    "toolBarConfig": {
+      "isVisible": true
+    },
+    "statusBarConfig": {
+      "isVisible": true,
+      "mode": "OVERLAY"
+    },
+    "loggingConfig": {
+      "rootLogger": {
+        "level": "INFO"
+      },
+      "isLoggingEnabled": true,
+      "isLoggingToConsoleEnabled": true,
+      "isLoggingToFileEnabled": true,
+      "loggerLevels": {}
+    },
+    "multiBoxOverlayConfig": {
+      "visibility": "ON"
+    },
+    "sourceInfo": {
+      "sources": [
+        {
+          "type": "org.janelia.saalfeldlab.paintera.state.raw.ConnectomicsRawState",
+          "state": {
+            "backend": {
+              "type": "org.janelia.saalfeldlab.paintera.state.raw.n5.N5BackendRaw",
+              "data": {
+                "uri": "file:/C:/Users/alsuc/Documents/UNIVERSIDAD/CUARTO/1Cuatri/PID/Trabajo/Trabajo/Ground%20Truths/1/.h5",
+                "dataset": "/t0/channel0"
+              }
+            },
+            "name": "channel0",
+            "composite": {
+              "type": "org.janelia.saalfeldlab.paintera.composition.CompositeCopy",
+              "data": {}
+            },
+            "converter": {
+              "min": 245.0,
+              "max": 10.0,
+              "alpha": 1.0,
+              "color": "#FFFFFF"
+            },
+            "interpolation": "NEARESTNEIGHBOR",
+            "isVisible": true,
+            "resolution": [
+              0.5822226,
+              0.5822226,
+              1.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "type": "org.janelia.saalfeldlab.paintera.state.label.ConnectomicsLabelState",
+          "state": {
+            "backend": {
+              "type": "org.janelia.saalfeldlab.paintera.state.label.n5.N5BackendPainteraDataset",
+              "data": {
+                "dataset": "/channel0",
+                "fragmentSegmentAssignment": {
+                  "actions": []
+                }
+              }
+            },
+            "selectedIds": [
+              47
+            ],
+            "lastSelection": 47,
+            "name": "labels",
+            "meshSettings": {
+              "globalSettings": {
+                "numScaleLevels": 1
+              },
+              "meshSettings": [
+                {
+                  "isManaged": false,
+                  "id": 2,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 3,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 4,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 5,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 6,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 7,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 8,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 9,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 10,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 11,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659841,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 16,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 17,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 20,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 21,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 22,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 23,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 24,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 25,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 26,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 27,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 28,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 29,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 30,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 31,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 32,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 34,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 35,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 36,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 37,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 38,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 39,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 40,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 41,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 42,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 43,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 44,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 45,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 46,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": 47,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659823,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659824,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659821,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659822,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659819,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659820,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659839,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659840,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659837,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659838,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659835,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659836,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659833,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659834,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659831,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659832,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659829,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659830,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659827,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659828,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659825,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                },
+                {
+                  "isManaged": false,
+                  "id": -4222124650659826,
+                  "settings": {
+                    "numScaleLevels": 1
+                  }
+                }
+              ]
+            },
+            "composite": {
+              "type": "org.janelia.saalfeldlab.paintera.composition.ARGBCompositeAlphaYCbCr",
+              "data": {}
+            },
+            "converter": {
+              "seed": 1
+            },
+            "interpolation": "NEARESTNEIGHBOR",
+            "isVisible": true,
+            "resolution": [
+              0.5822226,
+              0.5822226,
+              1.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "currentSourceIndex": 1,
+      "numSources": 2
+    },
+    "version": "1.6.0"
+  }
+}

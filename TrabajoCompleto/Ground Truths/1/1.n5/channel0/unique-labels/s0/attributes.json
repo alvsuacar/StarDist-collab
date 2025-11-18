@@ -1,0 +1,18 @@
+{
+  "dataType": "uint64",
+  "compression": {
+    "type": "gzip",
+    "useZlib": false,
+    "level": -1
+  },
+  "blockSize": [
+    108,
+    108,
+    110
+  ],
+  "dimensions": [
+    108,
+    108,
+    110
+  ]
+}

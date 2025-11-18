@@ -1,0 +1,14 @@
+{
+  "multiScale": true,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "resolution": [
+    0.5822226,
+    0.5822226,
+    1.0
+  ],
+  "isLabelMultiset": true
+}

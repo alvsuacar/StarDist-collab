@@ -1,0 +1,10 @@
+{
+  "painteraData": {
+    "type": "label"
+  },
+  "maxId": 47,
+  "labelBlockLookup": {
+    "type": "n5-filesystem-relative",
+    "scaleDatasetPattern": "label-to-block-mapping/s%d"
+  }
+}
