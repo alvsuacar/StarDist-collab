@@ -12,23 +12,20 @@ El proyecto incluye: preprocesamiento, entrenamiento, predicción, evaluación, 
 📦 StarDist-3D-Segmentation/
 │
 ├── README.md
-├── Articulos/                 
 │
-├── 1_data/
-│   └── 1_data.ipynb           
+├── Articulos/                       
 │
-├── 2_training/
-│   └── 2_training.ipynb       
-│
-├── 3_prediccion/
-│   └── 3_prediccion.ipynb     
-│
-├── data/                      
-├── Ground Truths/             
-├── models/                    
-└── resultados/                
+├── TrabajoCompleto
+    ├── data/                      
+    ├── Ground Truths/             
+    ├── models/                    
+    ├── resultados/
+    ├── 1_data.ipynb   
+    ├── 2_training.ipynb  
+    └── 3_prediccion.ipynb  
+            
 ```
-
+    
 ---
 
 # 🧠 Contexto Técnico
